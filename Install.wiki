@@ -1,9 +1,9 @@
-#How to install and update iRAP.
+# How to install and update iRAP.
 
 = Install =
 
   # Get IRAP from the repository
-   git clone git://lime.ebi.ac.uk/ebi/microarray/home/gxa/irap irap_src
+   git clone  https://code.google.com/p/irap/ irap_src
   # Install IRAP and all dependencies (3rd party software) to a directory (e.g. irap_install)
    ./irap_src/scripts/irap_install.sh -a irap_install -s irap_src
   # Setup the shell environment using the irap_setup.sh file: e.g., assuming that you installed IRAP in irap_install you could setup the environment using
