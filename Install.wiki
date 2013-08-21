@@ -2,7 +2,7 @@
 
 = Install =
 
-# Get IRAP from the repository
+  # Get IRAP from the repository
    git clone git://lime.ebi.ac.uk/ebi/microarray/home/gxa/irap irap_src
 
 # Install IRAP and all dependencies (3rd party software) to a directory (e.g. irap_install)
