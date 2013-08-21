@@ -1,4 +1,4 @@
-# How to install and update iRAP.
+#summary How to install and update iRAP.
 
 = Install =
 
