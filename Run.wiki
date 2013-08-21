@@ -8,12 +8,12 @@
     # reads  (files in FASTQ format)
   # Run the analysis (this may take  a long time)
     * Minimal command line options, e.g.,
-       irap conf=myexp.conf
+       `irap conf=myexp.conf`
     * Define or override options given in the configuration file, e.g.,
-       irap conf=myexp.conf mapper=tophat1 quant_method=htseq1 de_method=deseq
+       `irap conf=myexp.conf mapper=tophat1 quant_method=htseq1 de_method=deseq`
   # Check your results
     * Check the status of the files (created files versus expected files)
-       irap [your options used to run the analysis] status
+       `irap [your options used to run the analysis] status` 
     * Get the list of programs used, their version and citation (if available)
        `irap [your options used to run the analysis] show_citations`
 
@@ -22,6 +22,6 @@
 = Features under development =
 
   # Generate an HTML report based on the results produced (this may take a long time to complete)
-       irap [same options used to run the analysis] report
+       `irap [same options used to run the analysis] report`
   # Setup and upload some results as tracks to a web based genome browser (this may take a long time to complete).  
-       irap [same options used to run the analysis] report_browser
+       `irap [same options used to run the analysis] report_browser`
