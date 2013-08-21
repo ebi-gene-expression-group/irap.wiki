@@ -5,27 +5,14 @@
   # Add the required data to the data directory (see docs/myexp.conf for a brief explanation):
     # reference genome (file in FASTA format)
     # annotation (file in GTF format)
-    #reads  (files in FASTQ format)
+    # reads  (files in FASTQ format)
   # Run the analysis (this may take  a long time)
-    o Minimal command line options, e.g.,
+    * Minimal command line options, e.g.,
        irap conf=myexp.conf
-
-    o Define or override options given in the configuration file, e.g.,
+    * Define or override options given in the configuration file, e.g.,
        irap conf=myexp.conf mapper=tophat1 quant_method=htseq1 de_method=deseq
-
-3.4. Check your results
-    o Check the status of the files (created files versus expected files)
+  # Check your results
+    * Check the status of the files (created files versus expected files)
        irap [your options used to run the analysis] status
-
-3.5. Get the list of programs used, their version and citation (if available)
+    * Get the list of programs used, their version and citation (if available)
        irap [your options used to run the analysis] show_citations
-
-Add your content here.
-
-
-= Details =
-
-Add your content here.  Format your content with:
-  * Text in *bold* or _italic_
-  * Headings, paragraphs, and lists
-  * Automatic links to other wiki pages
