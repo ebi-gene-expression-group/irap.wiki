@@ -5,7 +5,7 @@
 All output files produced by IRAP will be placed in sub-folders under
 the folder with the name of the experiment defined in the
 configuration file. The directory tree created has the following structure (where
-<X> denotes the value of the parameter X):
+{{{<X>}}} denotes the value of the parameter X):
 
 {{{
 <name>/
