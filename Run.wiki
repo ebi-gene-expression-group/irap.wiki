@@ -2,7 +2,7 @@
 = How to run iRAP =
 
   # Prepare your  configuration file (an example is available in docs/myexp.conf)
-  # Add the required data to the data directory (see docs/myexp.conf for a brief explanation):
+  # Add the required data to the data directory (see [http://code.google.com/p/irap/wiki/Config example] for a brief explanation):
     # reference genome (file in FASTA format)
     # annotation (file in GTF format)
     # reads  (files in FASTQ format)
