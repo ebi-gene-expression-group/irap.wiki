@@ -1,4 +1,5 @@
 #summary How to install and update iRAP.
+#labels Phase-Deploy
 
 = Install =
 
