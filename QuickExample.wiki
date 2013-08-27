@@ -129,3 +129,10 @@ ls ecoli_ex/tophat1/htseq2/exons.raw.htseq2.tsv
 {{{
 ls ecoli_ex/tophat1/htseq2/deseq/*.genes_de.tsv
 }}}
+
+  * Run iRAP to process the experiment with a different set o methods 
+{{{ 
+irap conf=ecoli_example.conf mapper=osa quant_method=htse2 de_method=deseq max_threads=8
+irap conf=ecoli_example.conf mapper=osa quant_method=flux de_method=deseq max_threads=8
+
+}}}
