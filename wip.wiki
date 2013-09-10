@@ -2,7 +2,7 @@
 
 = Mappers =
 
-||*Mapper*||*Option name*||
+||*Mapper*||*Option name (mapper)*||
 || TopHat 1 || tophat1 ||
 || TopHat 2 || tophat2 || 
 || SMALT  || smalt || 
@@ -20,7 +20,7 @@ More information about the different mappers may be found [http://wwwdev.ebi.ac.
 
 = Quantification =
 
-||*Quantifier *||*Option name*||
+||*Quantifier *||*Option name (quant)*||
 || FluxCapacitor || flux_capa ||
 || HT-Seq (union mode) || htseq1 ||
 || HT-Seq (intersection non-empty mode) || htseq2 ||
@@ -31,11 +31,9 @@ More information about the different mappers may be found [http://wwwdev.ebi.ac.
 
 = Differential expression =
 
-||*Method*||*Option name*||
+||*Method*||*Option name (de)*||
 || DESeq || deseq ||
 || EdgeR || edger ||
 || VOOM  || voom  ||
 || Cuffdiff 1 || cuffdiff1 ||
 || Cuffdiff 2 || cuffdiff2 ||
-
-
