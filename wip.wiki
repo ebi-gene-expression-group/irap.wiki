@@ -16,6 +16,6 @@
 || STAR || star ||
 || OSA || osa ||
 
-More information about the different mappers may be found in http:://wwwdev.ebi.ac.uk/fg/hts_mappers.
+More information about the different mappers may be found [http://wwwdev.ebi.ac.uk/fg/hts_mappers here].
 
 = Quantification methods =
