@@ -1,6 +1,6 @@
 #summary Tools supported.
 
-= Mappers supported =
+= Mappers =
 
 ||*Mapper*||*Option name*||
 || TopHat 1 || tophat1 ||
@@ -18,4 +18,24 @@
 
 More information about the different mappers may be found [http://wwwdev.ebi.ac.uk/fg/hts_mappers here].
 
-= Quantification methods =
+= Quantification =
+
+||*Quantifier *||*Option name*||
+|| FluxCapacitor || flux_capa ||
+|| HT-Seq (union mode) || htseq1 ||
+|| HT-Seq (intersection non-empty mode) || htseq2 ||
+|| Cufflinks 1 (try to find novel transcripts/-g)|| cufflinks1 ||
+|| Cufflinks 2 (try to find novel transcripts/-g)|| cufflinks2 || 
+|| Cufflinks 1 (do  not assemble novel transcripts/-G)|| cufflinks1_nd ||
+|| Cufflinks 2 (do  not assemble novel transcripts/-G)|| cufflinks2_nd ||
+
+= Differential expression =
+
+||*Method*||*Option name*||
+|| DESeq || deseq ||
+|| EdgeR || edger ||
+|| VOOM  || voom  ||
+|| Cuffdiff 1 || cuffdiff1 ||
+|| Cuffdiff 2 || cuffdiff2 ||
+
+
