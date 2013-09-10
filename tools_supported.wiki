@@ -1,4 +1,4 @@
-#summary Options for selecting the mapper, quantification method and differential expression method.
+#summary Mapper, quantification method and differential expression method - parameters and options.
 
 = Mappers =
 
