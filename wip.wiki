@@ -1,0 +1,21 @@
+#summary Tools supported.
+
+= Mappers supported =
+
+||*Mapper*||*Option name*||
+|| TopHat 1 || tophat1 ||
+|| TopHat 2 || tophat2 || 
+|| SMALT  || smalt || 
+|| GSNAP || gsnap || 
+|| SOAPsplice || soapsplice ||  
+|| BWA || bwa1 ||
+|| BWA || bwa2 || 
+|| Bowtie 1 || bowtie1 || 
+|| Bowtie2 || bowtie2 ||
+|| GEM || gem ||
+|| STAR || star ||
+|| OSA || osa ||
+
+More information about the different mappers may be found in http:://wwwdev.ebi.ac.uk/fg/hts_mappers.
+
+= Quantification methods =
