@@ -66,7 +66,7 @@ data_dir=data
 #│         ├──  .fastq
 #│         ├──  .fastq
 #│         ├──  ...
-#└──  $reference
+#└──  reference
 #     └──  $species
 #          ├──  $gtf_file
 #          └──  $reference
