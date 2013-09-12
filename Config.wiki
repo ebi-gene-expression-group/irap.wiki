@@ -29,7 +29,7 @@ gtf_file=Homo_sapiens.GRCh37.66.gtf
 # Quantification method
 #quant_method=<pick one supported by IRAP>
 
-# Dif. expression method
+# Diff. expression method
 #de_method=<pick one supported by IRAP>
 
 # Check data (reads) quality (on|off)
