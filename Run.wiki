@@ -17,7 +17,7 @@
   # Check your results
     * Check the status of the files (created files versus expected files)
        `irap [your options used to run the analysis] status` 
-    * Get the list of programs used, their version and citation (if available)
+  # Get the list of programs used, their version and citation (if available)
        `irap [your options used to run the analysis] show_citations`
 
 ----
