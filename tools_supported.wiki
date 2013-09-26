@@ -21,7 +21,7 @@ More information about the different mappers may be found [http://wwwdev.ebi.ac.
 = Quantification =
 
 ||*Quantifier *||*Option name (quant)*||
-|| FluxCapacitor || flux_capa ||
+|| FluxCapacitor || flux_cap ||
 || HT-Seq (union mode) || htseq1 ||
 || HT-Seq (intersection non-empty mode) || htseq2 ||
 || Cufflinks 1 (try to find novel transcripts/-g)|| cufflinks1 ||
