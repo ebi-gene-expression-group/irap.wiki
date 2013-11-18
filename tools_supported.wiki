@@ -20,7 +20,7 @@ More information about the different mappers may be found [http://wwwdev.ebi.ac.
 
 = Quantification =
 
-||*Quantifier *||*Option name (quant)*||
+||*Quantifier *||*Option name (quant_method)*||
 || FluxCapacitor || flux_cap ||
 || HT-Seq (union mode) || htseq1 ||
 || HT-Seq (intersection non-empty mode) || htseq2 ||
@@ -31,7 +31,7 @@ More information about the different mappers may be found [http://wwwdev.ebi.ac.
 
 = Differential expression =
 
-||*Method*||*Option name (de)*||
+||*Method*||*Option name (de_method)*||
 || DESeq || deseq ||
 || EdgeR || edger ||
 || VOOM  || voom  ||
