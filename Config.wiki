@@ -126,7 +126,8 @@ myLib3_qual=33
 myLib3_ins=350
 myLib3_sd=60
 
-myLib4=f3_1.fastq f3_2.fastq
+# BAM files are supported since version 0.3.0
+myLib4=f3.bam
 myLib4_rs=50
 myLib4_qual=33
 myLib4_ins=350
