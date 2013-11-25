@@ -11,14 +11,17 @@
 = Install =
 
 
-  # Get IRAP from the repository
+  1. Get IRAP from the repository
    git clone  http://code.google.com/p/irap/ irap_clone
-  # Install IRAP and all dependencies (3rd party software) to a directory (e.g. irap_install)
+  2. Install IRAP and all dependencies (3rd party software) to a directory (e.g. irap_install)
    ./irap_clone/scripts/irap_install.sh -a irap_install -s irap_clone
 
-    NOTE: The install script will try to install many software dependencies (e.g., R, make, ruby, mappers, quantification methods, etc) but it does not install system devel/header packages (e.g., the X11 devel packages) - the devel/header packages need to be installed in the computer to successfully compile the different tools/programs.
+   The irap_install.sh script will try to install many software dependencies (e.g., R, make, ruby, mappers, quantification methods, etc) but it does not install system devel/header packages (e.g., the X11 devel packages) - the devel/header packages need to be installed in the computer to successfully compile the different tools/programs.
+    Upon the successful installation you should see the following message
 
-  # Setup the shell environment using the irap_setup.sh file: e.g., assuming that you installed IRAP in irap_install you could setup the environment using
+    [INFO] Installation complete
+
+  3. Setup the shell environment using the irap_setup.sh file: e.g., assuming that you installed IRAP in irap_install you could setup the environment using
    source irap_install/irap_setup.sh
 or, assuming that you use Bash as your shell, add the contents of the irap_setup.sh file to your ~/.bash_profile file.
 
