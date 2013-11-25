@@ -30,7 +30,5 @@ The irap_install.sh script will try to install many software dependencies (e.g.,
 = Update =
 
   # Go to the irap directory obtained from the repository (see point 1 above in Install)
-  # Get the updates
-{{{    git pull}}}
-  # Update the installation
-{{{    ./scripts/irap_install.sh -u -s .}}}
+  # Get the updates: `git pull`
+  # Update the installation: `./scripts/irap_install.sh -u -s .`
