@@ -7,6 +7,7 @@
     * tested with Fedora, RedHat, Scientific Linux, Ubuntu
     * development tools and libraries installed (e.g., glibc, gcc, readline) 
   * Internet connection (during the installation)
+  * Optional: some (3rd party) tools require Java 1.6 or greater
 
 = Install =
 
