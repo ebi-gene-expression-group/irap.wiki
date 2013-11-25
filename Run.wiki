@@ -5,7 +5,7 @@
   # Add the required data to the data directory (see [http://code.google.com/p/irap/wiki/Config example] for a brief explanation):
     # reference genome (file in FASTA format)
     # annotation (file in GTF format)
-    # reads  (files in FASTQ format)
+    # reads  (files in FASTQ format or BAM format - since version 0.3.0)
   # Dry run to check if all required input files are in place
        `irap conf=myexp.conf -n`
   # Run the analysis (this may take  a long time)
