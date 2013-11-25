@@ -16,10 +16,14 @@
 
 `./irap_clone/scripts/irap_install.sh -a irap_install -s irap_clone`
 
-The irap_install.sh script will try to install many software dependencies (e.g., R, make, ruby, mappers, quantification methods, etc) but it does not install system devel/header packages (e.g., the X11 devel packages) - the devel/header packages need to be installed in the computer to successfully compile the different tools/programs.
-    Upon the successful installation you should see the following message
+  Upon the successful installation you should see the following message
 
     {{{[INFO] Installation complete}}}
+
+    The irap_install.sh script will try to install many software dependencies (e.g., R, make, ruby, mappers, quantification methods, etc) but it does not install system devel/header packages (e.g., the X11 devel packages) - the devel/header packages need to be installed in the computer to successfully compile the different tools/programs.
+
+    To avoid a reset in CPAN configuration do `export INIT_CPAN=no` before running irap_install.sh.
+  
   * Setup the shell environment using the irap_setup.sh file: e.g., assuming that you installed IRAP in irap_install you could setup the environment using
 
 `source irap_install/irap_setup.sh` 
