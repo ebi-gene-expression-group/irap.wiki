@@ -1,3 +1,7 @@
 #summary News about iRAP.
 
+  * 26/11/2013 - Release 0.3.0
+    ** Several fixes and improvements.
+    ** BAM support: accept BAM files as input (as an alternative for FASTQ files)
+    ** RPKMs: generate tsv files with RPKMs per feature/library.
   * 21/08/2013 - iRAP is now online.
