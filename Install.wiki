@@ -22,6 +22,7 @@
     {{{[INFO] Installation complete}}}
 
     The irap_install.sh script will try to install many software dependencies (e.g., R, make, ruby, mappers, quantification methods, etc) but it does not install system devel/header packages (e.g., the X11 devel packages) - the devel/header packages need to be installed in the computer to successfully compile the different tools/programs.
+    Some of the packages that need to be installed before installing iRAP and other 3rd party tools: zlib-devel, python-devel, bzip2-devel, python, readline-devel, libgfortran, gcc-gfortran, libX11-devel, libXt-devel,numpy,gd-devel.
 
     To avoid a reset in CPAN configuration do `export INIT_CPAN=no` before running irap_install.sh.
   
