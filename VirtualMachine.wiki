@@ -1,0 +1,7 @@
+#summary Virtual Machine with iRAP
+
+
+For a quick test you can download [http://www.ebi.ac.uk/~nf/irap_vm.zip this] Fedora 19 (64 bits) Virtual Machine with a copy of iRAP already installed and configured.
+
+ 
+To run the virtual machine (you will need [http://www.virtualbox.org/wiki/VirtualBox VirtualBox]).
