@@ -1,5 +1,8 @@
 #summary News about iRAP.
 
+  * 8/01/2014 - Release 0.3.3
+    ** Several fixes and improvements.
+    ** Upgrade of the 3rd party tools to more recent versions.
   * 26/11/2013 - Release 0.3.0
     ** Several fixes and improvements.
     ** BAM support: accept BAM files as input (as an alternative for FASTQ files)
