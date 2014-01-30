@@ -85,7 +85,7 @@ FE=SRR933990.fastq.gz
 FE_rs=50
 FE_qual=33
 
-FF=SRR933990.fastq.gz
+FF=SRR933991.fastq.gz
 FF_rs=50
 FF_qual=33
 
