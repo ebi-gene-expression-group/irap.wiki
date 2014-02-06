@@ -105,7 +105,7 @@ pe=myLib3 myLib4
 
 # Information for each library
 # LibName=Fastq file
-# LibName should start with a letter and contain only alphanumeric characters and the character _. LibName should not end in _1 or _2.
+# LibName should start with a letter and contain only alphanumeric characters and the character _. LibName should not contain in _1 or _2.
 myLib1=f1.fastq
 # read size
 myLib1_rs=75
