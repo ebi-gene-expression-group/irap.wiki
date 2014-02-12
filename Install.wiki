@@ -17,6 +17,7 @@
 
 `./irap_clone/scripts/irap_install.sh -a irap_install -s irap_clone`
 
+  Note: the . in  ./irap_clone/scripts is not a typo.
   Upon the successful installation you should see the following message
 
     {{{[INFO] Installation complete}}}
