@@ -5,9 +5,9 @@
 
   * Linux Operating system
     * tested with Fedora, RedHat, Scientific Linux, Ubuntu
-    * development tools and libraries installed (e.g., glibc, gcc, readline) 
+    * development tools and libraries installed: zlib-devel, python-devel, bzip2-devel, python, readline-devel, libgfortran, gcc-gfortran, libX11-devel, libXt-devel, numpy, gd-devel, libxml2, libxml2-devel, libpng, libpng-devel, python, java (1.6 or above)
   * Internet connection (during the installation)
-  * Optional: some (3rd party) tools require Java 1.6 or greater
+  
 
 = Install =
 
