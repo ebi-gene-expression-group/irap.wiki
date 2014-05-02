@@ -1,9 +1,6 @@
 #summary LSF
 
-iRAP exploits the Platform LSF job scheduler by splitting the analysis
-into multiple jobs with the aim of reducing the time to produce the
-results. From the user perspective, this can be achieved without
-changing the parameters, input files or configuration file.
+iRAP exploits the  LSF job scheduler with the aim of reducing the time to produce the results by splitting the analysis into multiple jobs . From the user perspective, this can be achieved without changing the parameters, input files or configuration file.
 
  * Use the irap_lsf command (instead of irap) to run iRAP in a cluster with the LSF job scheduler. irap_lsf accepts the same parameters as iRAP but splits the analysis into multiple jobs with the aim of reducing the time to analyze the data, e.g, `irap_lsf conf=myexp.conf` `irap_lsf conf=myexp.conf  mapper=tophat1 quant_method=htseq1 de_method=deseq`
 
