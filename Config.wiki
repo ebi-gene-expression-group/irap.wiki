@@ -28,13 +28,17 @@ gtf_file=Homo_sapiens.GRCh37.66.gtf
 # Quantification method
 #quant_method=<pick one supported by IRAP>
 
+#######################################
 # Dif. expression method
 #de_method=<pick one supported by IRAP>
 
+#######################################
 # Gene set enrichment (GSE) analysis
 # gse_tool=piano
 # See wiki for more options related to GSE
 
+######################################
+# QC
 # Check data (reads) quality (on|off)
 #qual_filtering=on
 
@@ -42,14 +46,34 @@ gtf_file=Homo_sapiens.GRCh37.66.gtf
 # only applicable if qual_filtering is on
 #trim_reads=y
 
-#Minimal base quality accepted (def. 10)
+# Minimum base quality accepted (def. 10)
 #min_read_quality=10
 
-#Number of threads that may be used by IRAP
+# Contamination check (cont_index parameter).  Reads that likely
+# originate from organisms other than the one under study can be
+# discarded during pre-processment of the reads. This is done by
+# aligning the reads to the genomes of organisms that might be a
+# source of contamination and discard those that map with a high
+# degree of fidelity. By default iRAP will check if the data is
+# contaminated by e-coli. An example to create a contamination
+# "database" is provided in the examples/ex_add2contaminationDB.sh
+# script. The value of the parameter should be the file name prefix of
+# the bowtie index files.
+
+# Disable contamination check
+#cont_index=no
+# Default value
+#cont_index=$(data_dir)/contamination/e_coli
+
+###########################################
+# Misc. options
+
+# Number of threads that may be used by IRAP
 #max_threads=1
 
 # Exon level quantification ? Yes (y)| No (n)
-# exon_quant=y
+#exon_quant=y
+
 # Transcript level quantification? Yes (y)| No (n)
 # transcript_quant=y
 # =============================================================================
