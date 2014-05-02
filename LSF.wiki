@@ -1,4 +1,4 @@
-#summary LSF.
+#summary LSF
 
 iRAP exploits the Platform LSF job scheduler by splitting the analysis
 into multiple jobs with the aim of reducing the time to produce the
@@ -12,9 +12,9 @@ changing the parameters, input files or configuration file.
        `irap_lsf conf=myexp.conf` `irap_lsf conf=myexp.conf
        mapper=tophat1 quant_method=htseq1 de_method=deseq`
 
- * Specific parameters to irap_lsf are provided using <a
-   href="https://wiki.archlinux.org/index.php/Environment_variables">environment
-   variables</a>. 
+ * Specific parameters to irap_lsf are provided using
+   [https://wiki.archlinux.org/index.php/Environment_variables environment
+   variables]
  
 || Variable || ||
 || MEM || Maximum memory that a job may use (in MB) || 
