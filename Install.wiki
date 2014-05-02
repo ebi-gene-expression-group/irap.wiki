@@ -59,14 +59,14 @@
  "step by step". This procedure may be useful when the full automatic
  installation procedure described above fails.
 
- * `export IRAP_DIR=path_to_directory_where_irap_will_be_installed`
- * `scripts/irap_install.sh -s . -x deps`
- * `scripts/irap_install.sh -s . -x core`
- * `scripts/irap_install.sh -s . -x R_packages`
- * `scripts/irap_install.sh -s . -x R3_packages`
- * `scripts/irap_install.sh -s . -x mappers`
- * `scripts/irap_install.sh -s . -x quant`
- * `scripts/irap_install.sh -s . -x fastq_qc`
- * `scripts/irap_install.sh -s . -x perl_packages`
- * `scripts/irap_install.sh -s . -x data`
- * `scripts/irap_install.sh -s . -v`
+ # `export IRAP_DIR=path_to_directory_where_irap_will_be_installed`
+ # `scripts/irap_install.sh -s . -x deps`
+ # `scripts/irap_install.sh -s . -x core`
+ # `scripts/irap_install.sh -s . -x R_packages`
+ # `scripts/irap_install.sh -s . -x R3_packages`
+ # `scripts/irap_install.sh -s . -x mappers`
+ # `scripts/irap_install.sh -s . -x quant`
+ # `scripts/irap_install.sh -s . -x fastq_qc`
+ # `scripts/irap_install.sh -s . -x perl_packages`
+ # `scripts/irap_install.sh -s . -x data`
+ # `scripts/irap_install.sh -s . -v`
