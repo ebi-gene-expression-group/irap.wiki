@@ -1,6 +1,6 @@
-#summary GSE analysis in iRAP
+#summary Gene set enrichment analysis in iRAP
 
-= GSE analysis in iRAP =
+= Gene set enrichment analysis in iRAP =
 
 iRAP can perform gene set enrichment (GSE) analysis based on the
 differential expression results.  Currently only the
@@ -34,4 +34,3 @@ file.
 The p-value cut-off can be defined using the gse_pvalue variable.
 
 `gse_pvalue=0.05`
-
