@@ -21,12 +21,14 @@
        `irap [your options used to run the analysis] status` 
   # Get the list of programs used, their version and citation (if available)
        `irap [your options used to run the analysis] show_citations`
+  # Generate an HTML report based on the results produced (this may take a long time to complete)
+       `irap [same options used to run the analysis] report`
+    * Use the irap_report_lsf command to speed up the report generation by exploiting multiple  computers in a cluster with the LSF job scheduler. 
+       `irap_report_lsf conf=myexp.conf` 
 
 ----
 
 = Features under development =
 
-  # Generate an HTML report based on the results produced (this may take a long time to complete)
-       `irap [same options used to run the analysis] report`
   # Setup and upload some results as tracks to a web based genome browser (this may take a long time to complete).  
        `irap [same options used to run the analysis] report_browser`
