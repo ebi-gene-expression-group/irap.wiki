@@ -43,7 +43,7 @@ More information about the different mappers may be found [http://wwwdev.ebi.ac.
 ||*Tool*||*Option name (gse_tool)*||
 || Piano|| piano ||
 
-Although the [http://www.bioconductor.org/packages/release/bioc/html/piano.html piano] is the only tool supported, it includes several methods that may be used: mean, median, sum, fisher, stouffer, tailStrength, wilcoxon, reporter, and page. For information about these methods and Piano we refer to the Piano documentation available [http://www.bioconductor.org/packages/release/bioc/html/piano.html here]. More information about how to enable GSE analysis in iRAP is provided [http://code.google.com/p/irap/wiki/GSE here].
+Although [http://www.bioconductor.org/packages/release/bioc/html/piano.html Piano] is the only tool supported, it includes several methods that may be used: mean, median, sum, fisher, stouffer, tailStrength, wilcoxon, reporter, and page. For information about these methods and Piano we refer to the Piano documentation available [http://www.bioconductor.org/packages/release/bioc/html/piano.html here]. More information about how to enable GSE analysis in iRAP is provided [http://code.google.com/p/irap/wiki/GSE here].
 
 
 
