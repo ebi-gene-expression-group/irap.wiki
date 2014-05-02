@@ -1,7 +1,6 @@
 #summary Example of a configuration file with comments
 
 {{{
-# A line starting with a # is ignored 
 # =============================================================================
 # name that you want to give to the experiment (no spaces)
 # All files produced by irap will be placed in a folder with the given name.
@@ -21,7 +20,7 @@ reference=Homo_sapiens.GRCh37.66.dna.fa
 gtf_file=Homo_sapiens.GRCh37.66.gtf
 
 # =============================================================================
-# IRAP options (may be provided/overrided in the command line)
+# IRAP options (may be provided in the command line)
 
 # Mapper
 #mapper=<pick one supported by IRAP>
@@ -29,13 +28,17 @@ gtf_file=Homo_sapiens.GRCh37.66.gtf
 # Quantification method
 #quant_method=<pick one supported by IRAP>
 
-# Diff. expression method
+# Dif. expression method
 #de_method=<pick one supported by IRAP>
+
+# Gene set enrichment (GSE) analysis
+# gse_tool=piano
+# See wiki for more options related to GSE
 
 # Check data (reads) quality (on|off)
 #qual_filtering=on
 
-# Trim all reads to the minimum read size after quality trimming (y|n)
+# Trim all reads to the minimum read size after quality trimming -  Yes (y)| No (n)
 # only applicable if qual_filtering is on
 #trim_reads=y
 
@@ -45,6 +48,10 @@ gtf_file=Homo_sapiens.GRCh37.66.gtf
 #Number of threads that may be used by IRAP
 #max_threads=1
 
+# Exon level quantification ? Yes (y)| No (n)
+# exon_quant=y
+# Transcript level quantification? Yes (y)| No (n)
+# transcript_quant=y
 # =============================================================================
 # full or relative path to the directory where all the data can be found.
 data_dir=data
@@ -92,20 +99,23 @@ Pink=myLib3
 Grey=myLib4
 
 # technical replicates
-# technical.replicates="myLib1,myLib2;myLib3;myLib4"
+# technical.replicates="myLib1,myLib2;myLib3;mylib4"
 
-# Note 1: groups and contrasts names should start with a letter and contain only alphanumeric characters and the character _.
+# Note: names of groups, contrasts, and libraries should start with a letter and contain only alphanumeric characters and the character _. 
+
 # =============================================================================
 # Data
 
-# list the names of your single-end (se) and paired (pe) libraries
-se=myLib1 myLib2
-pe=myLib3 myLib4
-# note: if you don't have se libs then you just need to do se=
 
 # Information for each library
 # LibName=Fastq file
-# LibName should start with a letter and contain only alphanumeric characters and the character _. LibName should not contain in _1 or _2.
+# Note:
+# 1. LibName should start with a letter and contain only alphanumeric characters and the character _. LibName should not contain in _1 or _2.
+# 2. LibName should be different from the name of the fastq file, for instance 
+# f1=f1.fastq
+# will produce an error.
+ 
+# Single-end
 myLib1=f1.fastq
 # read size
 myLib1_rs=75
@@ -119,26 +129,56 @@ myLib2_rs=75
 # quality encoding (33 or 64)
 myLib2_qual=33
 
+
+# Paired-end
 # LibName=Fastq files
 myLib3=f3_1.fastq f3_2.fastq
+# read size
 myLib3_rs=50
+# quality encoding (33 or 64)
 myLib3_qual=33
+# insert size
 myLib3_ins=350
+# standard deviation
 myLib3_sd=60
 
-# BAM files are supported since version 0.3.0
-myLib4=f3.bam
+# LibName=Fastq files
+myLib4=f4_1.fastq f4_2.fastq
+# read size
 myLib4_rs=50
+# quality encoding (33 or 64)
 myLib4_qual=33
+# insert size
 myLib4_ins=350
+# standard deviation
 myLib4_sd=60
 
+# list the names of your single-end (se) and paired (pe) libraries
+se=myLib1 myLib2
+pe=myLib3 myLib4
+# No SE data
+# se=
+# No PE data
+# pe=
 
+##################################################################
+#
+# Passing/overriding parameters
 
+# It is possible to pass parameters to the mappers and quantification
+# methods but that should be done carefully since it may break the
+# pipeline (if the location of the input and/or output files is
+# changed).
 
+# Overriding/changing the mappers' parameters:
+# <mapper>_map_options=options 
+# Example:
+# tophat2_map_options=--min-intron-length 5 --no-coverage-search
 
-
-
+# Overriding/changing the parameters of the quantification methods: 
+# <quant_method>_params=options
+# Example
+# htseq_params= -q
 
 
 }}}
