@@ -62,6 +62,7 @@
  # `export IRAP_DIR=path_to_directory_where_irap_will_be_installed`
  # `scripts/irap_install.sh -s . -x deps`
  # `scripts/irap_install.sh -s . -x core`
+ # `source $IRAP_DIR/irap_setup.sh`
  # `scripts/irap_install.sh -s . -x R_packages`
  # `scripts/irap_install.sh -s . -x R3_packages`
  # `scripts/irap_install.sh -s . -x mappers`
