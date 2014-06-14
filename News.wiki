@@ -1,5 +1,6 @@
 #summary News about iRAP.
 
+  * 14/06/2014 - Release 0.4.2. Several fixes and improvements (mostly in the report generation). 
   * 06/06/2014 - Manuscript describing iRAP available in [http://biorxiv.org/content/early/2014/06/06/005991 bioRxiv].
   * 02/05/2014 - Release 0.4.0
     ** Include support for gene set enrichment (GSE) analysis.
