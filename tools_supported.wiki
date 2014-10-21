@@ -15,8 +15,9 @@
 || GEM || gem ||
 || STAR || star ||
 || OSA || osa ||
+|| MapSplice || mapsplice ||
 
-More information about the different mappers may be found [http://wwwdev.ebi.ac.uk/fg/hts_mappers here].
+More information about the different mappers and links to the respective websites may be found [http://wwwdev.ebi.ac.uk/fg/hts_mappers here].
 
 = Quantification =
 
@@ -28,6 +29,7 @@ More information about the different mappers may be found [http://wwwdev.ebi.ac.
 || Cufflinks 2 (try to find novel transcripts/-g)|| cufflinks2 || 
 || Cufflinks 1 (do  not assemble novel transcripts/-G)|| cufflinks1_nd ||
 || Cufflinks 2 (do  not assemble novel transcripts/-G)|| cufflinks2_nd ||
+|| NURD|| nurd ||
 
 = Differential expression (DE) =
 

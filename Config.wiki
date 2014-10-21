@@ -102,7 +102,10 @@ data_dir=data
 #          ├──  $gtf_file
 #          └──  $reference
 #
-# Note: $<var> denotes the value defined for the variable <var>
+# Notes: 
+#  1) $<var> denotes the value defined for the variable <var> 
+#  2) Since version 0.5.0 the raw data (.fastq/.bam) files may be
+# distributed across several sub-folders.
 
 
 # =============================================================================
@@ -121,6 +124,9 @@ purlpleVsGrey=Purple Grey
 Purlple=myLib1 myLib2
 Pink=myLib3
 Grey=myLib4
+
+# optional parameter: used in the report (HTML) generation.
+# groups=Purple Pink Grey
 
 # technical replicates
 # technical.replicates="myLib1,myLib2;myLib3;mylib4"
@@ -145,6 +151,16 @@ myLib1=f1.fastq
 myLib1_rs=75
 # quality encoding (33 or 64)
 myLib1_qual=33
+
+# strand specific protocol?
+# mylib1_strand=first 
+# mylib1_strand=second
+# Default value is both (strands)
+# mylib1_strand=both
+
+# Have the file in a different sub-folder
+# mylib1_dir=somesubfolder
+
 
 # LibName=Fastq file
 myLib2=f2.fastq
@@ -176,6 +192,9 @@ myLib4_qual=33
 myLib4_ins=350
 # standard deviation
 myLib4_sd=60
+
+
+
 
 # list the names of your single-end (se) and paired (pe) libraries
 se=myLib1 myLib2
