@@ -1,6 +1,7 @@
 #summary Example of a configuration file with comments
 
 {{{
+# This is a comment (lines that start with a # are ignored)
 # =============================================================================
 # name that you want to give to the experiment (no spaces)
 # All files produced by irap will be placed in a folder with the given name.
