@@ -25,6 +25,10 @@
        `irap [same options used to run the analysis] report`
     * Use the irap_report_lsf command to speed up the report generation by exploiting multiple  computers in a cluster with the LSF job scheduler. 
        `irap_report_lsf conf=myexp.conf` 
+    * To regenerate the HTML report after adding/removing samples or contrasts from the configuration file
+       `irap [same options used to run the analysis] clean_report`
+       `irap [same options used to run the analysis] report`
+      
 
 ----
 
