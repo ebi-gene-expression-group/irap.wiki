@@ -31,4 +31,4 @@
 = Features under development =
 
   # Setup and upload some results as tracks to a web based genome browser (this may take a long time to complete).  
-       `irap [same options used to run the analysis] report_browser`
+       `irap [same options used to run the analysis] report_browser browser=y`
