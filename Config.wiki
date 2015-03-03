@@ -21,26 +21,58 @@ reference=Homo_sapiens.GRCh37.66.dna.fa
 gtf_file=Homo_sapiens.GRCh37.66.gtf
 
 # =============================================================================
-# IRAP options (may be provided in the command line)
+# IRAP options (may be provided/overriden in the command line)
 
+#######################################
 # Mapper
 #mapper=<pick one supported by IRAP>
 
+#######################################
 # Quantification method
 #quant_method=<pick one supported by IRAP>
 
 #######################################
 # Dif. expression method
+# Requires: contrasts to be defined (see below)
 #de_method=<pick one supported by IRAP>
 
 #######################################
 # Gene set enrichment (GSE) analysis
+# Requires: de_method to be defined
+# Tool to use (none|piano)
 # gse_tool=piano
-# See wiki for more options related to GSE
+
+# gse_method: (mean|median|sum|fisher|fisher-exact|stouffer|tailStrength|wilcoxon|reporter|page) see Piano vignete documentation for more details
+#gse_method=fisher
+#gse_pvalue=0.05
+# Minimum number of genes in a gene set
+#gse_minsize=3
+
+
+
+#  TSV file with gene annotation
+#  Format: "ID","Name","locus","source","lname","GO","GOterm","KEGG"
+#  Description:
+#  ID=gene_id (this is mandatory and should match the one given in the gtf file)
+#  Name=gene name
+#  locus=chr:start--end
+#  source=biotype
+#  lname=gene name
+#  GO=go ids (multiple values can be separated by,)
+#  GO=GO terms (multiple values can be separated by,)
+#  KEGG=Kegg ids (multiple values can be separated by,)
+#  If auto is defined then iRAP will *try* to generate the file
+#  - this may take a considerable amount of time and will only work
+#    for a reduced number of species
+#  off - default value
+#annot_tsv=<path2tsv file|auto|off>
 
 ######################################
 # QC
-# Check data (reads) quality (on|off)
+# Check data (reads) quality (on|off|none)
+# on  - reads are filtered out based on their quality
+# off - the quality of the reads is assessed but no filtering is done
+# none- no quality control is performed
 #qual_filtering=on
 
 # Trim all reads to the minimum read size after quality trimming -  Yes (y)| No (n)
@@ -127,10 +159,10 @@ Pink=myLib3
 Grey=myLib4
 
 # optional parameter: used in the report (HTML) generation.
-# groups=Purple Pink Grey
+#groups=Purple Pink Grey
 
 # technical replicates
-# technical.replicates="myLib1,myLib2;myLib3;mylib4"
+#technical.replicates="myLib1,myLib2;myLib3;mylib4"
 
 # Note: names of groups, contrasts, and libraries should start with a letter and contain only alphanumeric characters and the character _. 
 
@@ -154,14 +186,19 @@ myLib1_rs=75
 myLib1_qual=33
 
 # strand specific protocol?
-# mylib1_strand=first 
-# mylib1_strand=second
+#mylib1_strand=first 
+#mylib1_strand=second
 # Default value is both (strands)
-# mylib1_strand=both
+#mylib1_strand=both
 
 # Have the file in a different sub-folder
 # mylib1_dir=somesubfolder
 
+# See SAM/BAM specification for more details about the following two parameters
+# read group id (to be included in the BAM file) - this is not supported by all mappers
+# myLib1_rgid=
+# sam/bam header lines to include in the BAM file
+# myLib1_shl="@CO\tThis is a comment\n@CO\tand another line..."
 
 # LibName=Fastq file
 myLib2=f2.fastq
