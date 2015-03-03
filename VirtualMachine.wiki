@@ -4,10 +4,10 @@
 
 A [http://www.docker.com/ Docker] file for iRAP is available [http://www.ebi.ac.uk/~nf/irap/iRAP.docker here]. 
 
-Information about iRAP's docker wrapper for PanCancer project is available [https://code.google.com/p/irap/source/browse/pcawg/README.txt here]. 
+Information about iRAP's docker wrapper for [http://pancancer.info/ PanCancer] project is available [https://code.google.com/p/irap/source/browse/pcawg/README.txt here]. 
 
 
-= VirtualBox =
+= VirtualBox=
 
 For a quick test you can download [http://www.ebi.ac.uk/~nf/irap_vm.zip this] Fedora 19 (64 bits) Virtual Machine with a copy of iRAP already installed and configured.
 
