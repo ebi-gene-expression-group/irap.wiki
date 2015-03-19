@@ -101,22 +101,17 @@
 
 
 * Output files
-  # Filtered FASTQ files
+** Filtered FASTQ files
  ls ecoli_ex/data/*.f.fastq
-
-  # Bam files
+** Bam files
  ls ecoli_ex/tophat1/*.bam
-
-  # Gene level quantification
+** Gene level quantification
  ls ecoli_ex/tophat1/htseq2/genes.raw.htseq2.tsv
-
-  # Transcript/isoform level quantification
+** Transcript/isoform level quantification
  ls ecoli_ex/tophat1/htseq2/transcripts.raw.htseq2.tsv
-
-  # Exon level quantification
+** Exon level quantification
  ls ecoli_ex/tophat1/htseq2/exons.raw.htseq2.tsv
-
-  # Differential expression  
+** Differential expression  
  ls ecoli_ex/tophat1/htseq2/deseq/*.genes_de.tsv
 
 
