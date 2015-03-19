@@ -1,4 +1,4 @@
-#LSF
+#Using iRAP in a cluster with a LSF job scheduler
 
 iRAP can be used with the  LSF job scheduler with the aim of reducing the time to produce the results by splitting the analysis into multiple jobs . From the user perspective, this can be achieved without changing the parameters, input files or configuration file.
 
