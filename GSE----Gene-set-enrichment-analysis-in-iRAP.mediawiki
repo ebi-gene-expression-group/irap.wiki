@@ -1,4 +1,3 @@
-#summary Gene set enrichment analysis in iRAP
 
 = Gene set enrichment analysis in iRAP =
 
