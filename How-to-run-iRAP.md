@@ -3,9 +3,9 @@
 
 1. Prepare your  configuration file (an example is available in docs/myexp.conf)
 2. Add the required data to the data directory (see [example](http://code.google.com/p/irap/wiki/Config) for a brief explanation):
-** reference genome (file in FASTA format)
-** annotation (file in GTF format)
-** reads  (files in FASTQ format or BAM format - since version 0.3.0)
+ * reference genome (file in FASTA format)
+ * annotation (file in GTF format)
+ * reads  (files in FASTQ format or BAM format - since version 0.3.0)
 3. Dry run to check if all required input files are in place
 
        `irap conf=myexp.conf -n`
