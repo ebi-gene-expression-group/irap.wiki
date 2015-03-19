@@ -11,9 +11,10 @@
 
 = Install =
 
-  * Get IRAP from the repository 
+   * 1. Get iRAP from the repository 
 `git clone  http://code.google.com/p/irap/ irap_clone`
-  * Install IRAP and all dependencies (3rd party software) to a directory (e.g. irap_install)
+
+   * 2. Install iRAP and all dependencies (3rd party software) to a directory (e.g. irap_install)
 
 `./irap_clone/scripts/irap_install.sh -a irap_install -s irap_clone`
 
@@ -35,10 +36,11 @@
     Some of the packages that need to be installed before installing
     iRAP and other 3rd party tools are: zlib-devel, python-devel,
     bzip2-devel, python, readline-devel, libgfortran, gcc-gfortran,
-    libX11-devel, libXt-devel,numpy,gd-devel.
+    libX11-devel, libXt-devel,numpy,gd-devel (see full list above).
 
+*Install failed?* Please try the manual install described below.
   
-  * Setup the shell environment using the irap_setup.sh file: e.g., assuming that you installed IRAP in irap_install you could setup the environment using
+  * 3. Setup the shell environment using the irap_setup.sh file: e.g., assuming that you installed IRAP in irap_install you could setup the environment using
 
 `source irap_install/irap_setup.sh` 
 
@@ -47,9 +49,10 @@
 
 = Update =
 
-  # Go to the irap directory obtained from the repository (see point 1 above in Install)
+  # Go to the iRAP directory obtained from the repository (see point 1 above in Install)
   # Get the updates: `git pull`
-  # Update the installation: `./scripts/irap_install.sh -u -s .`
+  # Update iRAP's installed code: `./scripts/irap_install.sh -u -s .`
+  # Update iRAP's installed code and all dependencies: `./scripts/irap_install.sh -a -s .`
 
 
 = Manual Install = 
