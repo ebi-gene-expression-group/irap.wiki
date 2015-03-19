@@ -1,5 +1,5 @@
 
-* Mapper, quantification method and differential expression method - parameters and options
+* Tools supported - parameters and options
 
 ** Mappers
 
