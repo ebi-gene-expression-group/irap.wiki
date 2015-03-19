@@ -63,5 +63,5 @@ Some of the packages that need to be installed before installing    iRAP and oth
 
 1. Go to the iRAP directory obtained from the repository (see point 1 above in Install)
 2. Get the updates: `git pull`
-3. Update iRAP's installed code: `./scripts/irap_install.sh -u -s .`
+3. Update iRAP's installed code (use only when the minor version changed): `./scripts/irap_install.sh -u -s .`
 4. Update iRAP's installed code and all dependencies: `./scripts/irap_install.sh -a -s .`
