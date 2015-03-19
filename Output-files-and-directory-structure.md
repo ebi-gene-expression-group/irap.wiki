@@ -1,6 +1,6 @@
 
 
-# Output files and directory structure =
+# Output files and directory structure
 
 All output files produced by IRAP will be placed in sub-folders under
 the folder with the name of the experiment defined in the
