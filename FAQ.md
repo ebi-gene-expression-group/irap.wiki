@@ -1,4 +1,4 @@
-#summary FAQ.
+#FAQ
 
 **1. How to create a "contamination" database?**
 
