@@ -20,7 +20,7 @@
 
 More information about the different mappers and links to the respective websites may be found [[http://wwwdev.ebi.ac.uk/fg/hts_mappers][here]].
 
-**Quantification
+** Quantification
 
 |Quantifier |Option name (quant_method)|
 | FluxCapacitor | flux_cap |
