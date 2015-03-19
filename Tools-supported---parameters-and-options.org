@@ -1,6 +1,7 @@
-#Mapper, quantification method and differential expression method - parameters and options.
 
-* Mappers
+* Mapper, quantification method and differential expression method - parameters and options
+
+** Mappers
 
 |Mapper|Option name (mapper)|
 | TopHat 1 | tophat1 |
@@ -19,7 +20,7 @@
 
 More information about the different mappers and links to the respective websites may be found [[http://wwwdev.ebi.ac.uk/fg/hts_mappers][here]].
 
-*Quantification
+**Quantification
 
 |Quantifier |Option name (quant_method)|
 | FluxCapacitor | flux_cap |
@@ -31,7 +32,7 @@ More information about the different mappers and links to the respective website
 | Cufflinks 2 (do  not assemble novel transcripts/-G)| cufflinks2_nd |
 | NURD| nurd |
 
-* Differential expression (DE)
+** Differential expression (DE)
 
 |Method|Option name (de_method)|
 | DESeq | deseq |
@@ -41,7 +42,7 @@ More information about the different mappers and links to the respective website
 | Cuffdiff 2 | cuffdiff2 |
 
 
-* Gene set enrichment analysis (GSE)
+** Gene set enrichment analysis (GSE)
 
 |Tool|Option name (gse_tool)|
 | Piano| piano |
