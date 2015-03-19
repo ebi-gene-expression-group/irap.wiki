@@ -5,7 +5,7 @@
 
 A [http://www.docker.com/ Docker] file for iRAP is available [http://www.ebi.ac.uk/~nf/irap/iRAP.docker here]. The respective docker image is available [http://www.ebi.ac.uk/~nf/irap/vm/iRAP-0.6.0.docker.tar.gz here]
 
-Information about iRAP's docker wrapper for [http://pancancer.info/ PanCancer] project is available [https://code.google.com/p/irap/source/browse/pcawg/README.txt here]. 
+Information about iRAP's docker wrapper for [http://pancancer.info/ PanCancer] project is available [https://github.com/nunofonseca/irap/tree/master/pcawg/README.txt here]. 
 
 =VirtualBox=
 
