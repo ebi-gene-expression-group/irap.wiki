@@ -1,6 +1,6 @@
-#summary Example of a configuration file with comments
+#Example of a configuration file with comments
 
-{{{
+<PRE>
 # This is a comment (lines that start with a # are ignored by iRAP)
 # =============================================================================
 # name that you want to give to the experiment (no spaces)
@@ -260,6 +260,4 @@ pe=myLib3 myLib4
 # <quant_method>_params=options
 # Example
 # htseq_params= -q
-
-
-}}}
+</PRE>
