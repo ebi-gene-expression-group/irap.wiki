@@ -1,4 +1,4 @@
-#summary How to run iRAP in a nutshell
+
 = How to run iRAP =
 
   # Prepare your  configuration file (an example is available in docs/myexp.conf)
