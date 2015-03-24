@@ -10,7 +10,7 @@
 # Install (option 1)
 
 1. Get iRAP from the repository 
-`git clone  http://code.google.com/p/irap/ irap_clone`
+`git clone https://github.com/nunofonseca/irap.git  irap_clone`
 
 2. Install iRAP and all dependencies (3rd party software) to a directory (e.g. irap_install)
 
