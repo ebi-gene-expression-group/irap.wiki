@@ -8,7 +8,7 @@ iRAP can be used with the  LSF job scheduler with the aim of reducing the time t
  
 Variables:
 * MEM  - Maximum memory that a job may use (in MB) 
-* THREADS - Number of threads to use - 
+* THREADS - Number of threads to use. 
 * QUEUE - Queue to where the jobs will be submitted (mandatory)
 
 
