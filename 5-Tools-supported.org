@@ -31,6 +31,9 @@ More information about the different mappers and links to the respective website
 | Cufflinks 1 (do  not assemble novel transcripts/-G)| cufflinks1_nd |
 | Cufflinks 2 (do  not assemble novel transcripts/-G)| cufflinks2_nd |
 | NURD| nurd |
+| Kallisto| kallisto | 
+| StringTie| stringtie |
+| RSEM (only works with STAR aligner) | rsem |
 
 ** Differential expression (DE)
 
