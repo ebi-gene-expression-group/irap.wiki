@@ -36,6 +36,7 @@
 
 * Create iRAP's experiment configuration file 
 
+
  # minimal configuration file for DE
  # experiment name
  name=ecoli_ex
@@ -51,7 +52,6 @@
  cont_index=no
  # Toplevel directory with the data
  # data_dir= 
- 
  # some contrasts...
  # GA=Group A
  contrasts=GAvsGB GBvsGA
@@ -59,9 +59,7 @@
  GBvsGA=GB GA
  GA=FA FB FC
  GB=FD FE FF
- 
  se=FA FB FC FD FE FF
- 
  FA=SRR933983.fastq.gz
  FA_rs=50
  FA_qual=33
