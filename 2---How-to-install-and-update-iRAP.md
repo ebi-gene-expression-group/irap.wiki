@@ -4,7 +4,7 @@
 * Linux Operating system
  * tested with Fedora, RedHat, Scientific Linux, Ubuntu
 * Development tools and libraries installed: zlib-devel python-devel bzip2-devel python readline-devel libgfortran gcc-gfortran gcc-c++ libX11-devel libXt-devel numpy gd-devel libxml2-devel libxml2 libpng libcurl-devel expat-devel  libpangocairo db-devel java python gcc g++ gfortran curl-config git which make bzip2 bison gettext-devel texlive unzip make wget sqlite sqlite-devel db4-devel libdb-devel graphviz tar java (1.6 or above)
- Please check the dockerfiles (in the docker folder) for an up-to-date list of required packages.
+ Please check the dockerfiles (in the [docker folder](https://github.com/nunofonseca/irap/tree/master/docker)) for an *up-to-date list of required packages*.
 * Internet connection (during the installation)
 * A terminal with a [Bash](https://www.gnu.org/software/bash/) shell
   
