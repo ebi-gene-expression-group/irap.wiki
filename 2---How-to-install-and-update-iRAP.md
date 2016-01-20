@@ -6,6 +6,7 @@
 * Development tools and libraries installed: zlib-devel python-devel bzip2-devel python readline-devel libgfortran gcc-gfortran gcc-c++ libX11-devel libXt-devel numpy gd-devel libxml2-devel libxml2 libpng libcurl-devel expat-devel  libpangocairo db-devel java python gcc g++ gfortran curl-config git which make bzip2 bison gettext-devel texlive unzip make wget sqlite sqlite-devel db4-devel libdb-devel graphviz tar java (1.6 or above)
  Please check the dockerfiles (in the docker folder) for an up-to-date list of required packages.
 * Internet connection (during the installation)
+* A terminal with a [Bash](https://www.gnu.org/software/bash/) shell
   
 
 # Install (option 1)
@@ -29,15 +30,9 @@ The irap_install.sh script will try to install many software    dependencies (e.
 
 Some of the packages that need to be installed before installing    iRAP and other 3rd party tools are: zlib-devel, python-devel,    bzip2-devel, python, readline-devel, libgfortran, gcc-gfortran, libX11-devel, libXt-devel,numpy,gd-devel (see full list above).
 
+Check the *Finish the configuration* topic below to conclude the installation.
+
 *Install failed?* Please try the manual install described below.
-  
-3. Setup the shell environment using the irap_setup.sh file: e.g., assuming that you installed IRAP in irap_install you could setup the environment using
-
-`source irap_install/irap_setup.sh` 
-
-   or, assuming that you use Bash as your shell, add the contents of the irap_setup.sh file to your ~/.bash_profile file
-
-
 
 
 # Manual Install  (option 2) 
@@ -46,6 +41,8 @@ Some of the packages that need to be installed before installing    iRAP and oth
  The following steps can be used to install iRAP and required tools
  "step by step". This procedure may be useful when the full automatic
  installation procedure described above fails.
+
+ Please run the following commands in the *same* [bash](https://www.gnu.org/software/bash/) shell.  
 
 1. `export IRAP_DIR=path_to_directory_where_irap_will_be_installed`
 2. `scripts/irap_install.sh -s . -x deps`
@@ -59,6 +56,15 @@ Some of the packages that need to be installed before installing    iRAP and oth
 10. `scripts/irap_install.sh -s . -x perl_packages`
 11. `scripts/irap_install.sh -s . -x data`
 12. `scripts/irap_install.sh -s . -v`
+
+# Finish the configuration
+
+In order to run iRAP several environment variables need to be defined in the shell. To setup the shell (Bash) environment using the irap_setup.sh file: e.g., assuming that you installed IRAP in irap_install you could setup the environment using
+
+`source irap_install/irap_setup.sh` 
+
+   or, assuming that you use Bash as your shell, add the contents of the irap_setup.sh file to your ~/.bash_profile file
+
 
 # Update
 
