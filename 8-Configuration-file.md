@@ -2,7 +2,7 @@
 <PRE>
 # This is a comment (lines that start with a # are ignored by iRAP)
 # =============================================================================
-# name that you want to give to the experiment (no spaces)
+# name that you want to give to the experiment/analysis (no spaces)
 # All files produced by irap will be placed in a folder with the given name.
 name=myexp
 
