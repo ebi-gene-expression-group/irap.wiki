@@ -37,7 +37,7 @@ gtf_file=Homo_sapiens.GRCh37.66.gtf
 
 #######################################
 # Gene set enrichment (GSE) analysis
-# Requires: de_method to be defined
+# Requires: de_method to be defined and a gene annotation file (see below).
 # Tool to use (none|piano)
 # gse_tool=piano
 
