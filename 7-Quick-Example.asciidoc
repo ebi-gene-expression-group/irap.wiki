@@ -32,12 +32,12 @@
  #wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR933/SRR933986/SRR933986.fastq.gz
  #wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR933/SRR933988/SRR933988.fastq.gz
 
-== Configuration file ==
+== Configuration/control file ==
 
-* Create iRAP's experiment configuration file 
+* Create iRAP's experiment configuration/control file 
 
 
- # minimal configuration file for DE
+ # minimal configuration file
  # experiment name
  name=ecoli_ex
  # species
