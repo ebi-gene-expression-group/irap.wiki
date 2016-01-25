@@ -1,8 +1,8 @@
 
 # How to run iRAP in a nutshell
 
-1. Prepare your  configuration file (an example is available in docs/myexp.conf)
-2. Add the required data to the data directory (see [example](http://code.google.com/p/irap/wiki/Config) for a brief explanation):
+1. Prepare your  configuration/control file (an example is available in docs/myexp.conf)
+2. Add the required data to the data directory (see [example](http://github.com/nunofonseca/irap/wiki/7-Quick-Example) for a brief explanation):
  * reference genome (file in FASTA format)
  * annotation (file in GTF format)
  * reads  (files in FASTQ format or BAM format - since version 0.3.0)
