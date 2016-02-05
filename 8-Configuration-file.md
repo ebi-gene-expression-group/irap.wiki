@@ -33,8 +33,12 @@ gtf_file=Homo_sapiens.GRCh37.66.gtf
 #######################################
 # Dif. expression method
 # Requires: contrasts to be defined (see below)
+
 #de_method=<pick one supported by IRAP>
 
+# used only in the HTML reports
+# de_pvalue_cutoff=0.05
+# de_num_genes_per_table=300
 #######################################
 # Gene set enrichment (GSE) analysis
 # Requires: de_method to be defined and a gene annotation file (see below).
