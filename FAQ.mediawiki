@@ -1,4 +1,4 @@
-#summary FAQ.
+
 
   * How to create a "contamination" database?
 A full example is provided in the examples folder (you may also see the file [[http://code.google.com/p/irap/source/browse/examples/ex_add2contaminationDB.sh here]]).
