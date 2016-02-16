@@ -4,45 +4,49 @@
 ** Mappers
 
 |Mapper|Option name (mapper)|
-| TopHat 1 | tophat1 |
-| TopHat 2 | tophat2 | 
-| SMALT  | smalt | 
-| GSNAP | gsnap |
-| SOAPsplice | soapsplice |
 | BWA | bwa1 |
 | BWA | bwa2 | 
 | Bowtie 1 | bowtie1 | 
 | Bowtie2 | bowtie2 |
 | GEM | gem |
-| STAR | star |
-| OSA | osa |
+| GSNAP | gsnap |
 | MapSplice | mapsplice |
+| OSA | osa |
+| SMALT  | smalt | 
+| SOAPsplice | soapsplice |
+| STAR | star |
+| TopHat 1 | tophat1 |
+| TopHat 2 | tophat2 | 
 
-More information about the different mappers and links to the respective websites may be found [[http://wwwdev.ebi.ac.uk/fg/hts_mappers][here]].
+More information about the different mappers and links to the
+respective websites may be found [[http://wwwdev.ebi.ac.uk/fg/hts_mappers][here]]. MapSplice is not installed by
+default (run irap_install.sh with the -x mapsplice option to try to
+install it).
 
 ** Quantification
 
 |Quantifier |Option name (quant_method)|
-| FluxCapacitor | flux_cap |
-| HT-Seq (union mode) | htseq1 |
-| HT-Seq (intersection non-empty mode) | htseq2 |
-| Cufflinks 1 (try to find novel transcripts/-g)| cufflinks1 |
-| Cufflinks 2 (try to find novel transcripts/-g)| cufflinks2 | 
 | Cufflinks 1 (do  not assemble novel transcripts/-G)| cufflinks1_nd |
+| Cufflinks 1 (try to find novel transcripts/-g)| cufflinks1 |
 | Cufflinks 2 (do  not assemble novel transcripts/-G)| cufflinks2_nd |
-| NURD| nurd |
+| Cufflinks 2 (try to find novel transcripts/-g)| cufflinks2 | 
+| FluxCapacitor | flux_cap |
+| HT-Seq (intersection non-empty mode) | htseq2 |
+| HT-Seq (union mode) | htseq1 |
 | Kallisto| kallisto | 
-| StringTie| stringtie |
+| NURD| nurd |
 | RSEM (only works with STAR aligner) | rsem |
+| StringTie| stringtie |
 
 ** Differential expression (DE)
 
 |Method|Option name (de_method)|
+| Cuffdiff 1 | cuffdiff1 |
+| Cuffdiff 2 | cuffdiff2 |
 | DESeq | deseq |
 | DESeq2 | deseq2 |
 | EdgeR | edger |
-| Cuffdiff 1 | cuffdiff1 |
-| Cuffdiff 2 | cuffdiff2 |
+| VOOM  | voom  |
 
 
 ** Gene set enrichment analysis (GSE)
@@ -50,4 +54,21 @@ More information about the different mappers and links to the respective website
 |Tool|Option name (gse_tool)|
 | Piano| piano |
 
-Although [[http://www.bioconductor.org/packages/release/bioc/html/piano.html Piano]] is the only tool supported, it includes several methods that may be used: mean, median, sum, fisher, stouffer, tailStrength, wilcoxon, reporter, and page. For information about these methods and Piano we refer to the Piano documentation available [[http://www.bioconductor.org/packages/release/bioc/html/piano.html here]]. More information about how to enable GSE analysis in iRAP is provided [[http://code.google.com/p/irap/wiki/GSE here]].
+Although
+[[http://www.bioconductor.org/packages/release/bioc/html/piano.html
+Piano]] is the only tool supported, it includes several methods that may
+be used: mean, median, sum, fisher, stouffer, tailStrength, wilcoxon,
+reporter, and page. Nothe that "fisher-exact" test is also available
+(although is not part of Piano). For information about these methods
+and Piano we refer to the Piano documentation available
+[[http://www.bioconductor.org/packages/release/bioc/html/piano.html
+here]]. More information about how to enable GSE analysis in iRAP is
+provided [[http://code.google.com/p/irap/wiki/GSE here]].
+
+
+** Gene fusion analysis
+
+|Tool|Option name (fusion_method) |
+| FusionMap | fusionmap |
+
+

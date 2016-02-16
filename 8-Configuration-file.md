@@ -46,6 +46,7 @@ gtf_file=Homo_sapiens.GRCh37.66.gtf
 # gse_tool=piano
 
 # gse_method: (mean|median|sum|fisher|fisher-exact|stouffer|tailStrength|wilcoxon|reporter|page) see Piano vignete documentation for more details
+# note: fisher-exact is implemented outside Piano's code
 #gse_method=fisher
 #gse_pvalue=0.05
 # Minimum number of genes in a gene set
@@ -69,6 +70,12 @@ gtf_file=Homo_sapiens.GRCh37.66.gtf
 #    for a reduced number of species
 #  off - default value
 #annot_tsv=<path2tsv file|auto|off>
+
+######################################
+# Fusion gene analysis (fusionmap|none)
+#fusion_method=none
+# minimum number of reads that need to support a fusion
+#fusion_support_reads=3
 
 ######################################
 # QC
@@ -193,6 +200,10 @@ myLib1_qual=33
 #mylib1_strand=second
 # Default value is both (strands)
 #mylib1_strand=both
+
+# if the libraries have been spiked then you may provide the fasta
+# file with the spiked sequences (in the raw_data folder)
+#spikein_fasta=
 
 # Have the file in a different sub-folder
 # mylib1_dir=somesubfolder

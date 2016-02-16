@@ -6,6 +6,7 @@
  * reference genome (file in FASTA format)
  * annotation (file in GTF format)
  * reads  (files in FASTQ format or BAM format - since version 0.3.0)
+
 3. Dry run to check if all required input files are in place
 
        `irap conf=myexp.conf -n`
@@ -23,13 +24,16 @@
        `irap_lsf conf=myexp.conf mapper=tophat1 quant_method=htseq1 de_method=deseq`
  
      More details [here](http://github.com/nunofonseca/irap/wiki/LSF).
+
 5. Check the  results
     * Check the status of the files (created files versus expected files)
 
        `irap [your options used to run the analysis] status` 
+
 6. Get the list of programs used, their version and citation (if available)
 
        `irap [your options used to run the analysis] show_citations`
+
 7. Generate an HTML report based on the results produced (this may take a long time to complete)
 
        `irap [same options used to run the analysis] report`
