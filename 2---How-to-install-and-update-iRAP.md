@@ -21,6 +21,7 @@ list of options) or go to the install option 2 below.
 
 
 1. Get iRAP from the repository 
+
 `git clone https://github.com/nunofonseca/irap.git  irap_clone`
 
 2. Install iRAP and all dependencies (3rd party software) to a directory (e.g. irap_install)
