@@ -30,6 +30,15 @@ gtf_file=Homo_sapiens.GRCh37.66.gtf
 # Quantification method
 #quant_method=<pick one supported by IRAP>
 
+# normalization of counts
+# tool to use (irap|none)
+# default: none
+# quant_norm_tool=irap 
+
+# normalization method to use (rpkm|deseq_nlib|tpm|none)
+# default: none
+# quant_norm_method=rpkm 
+
 #######################################
 # Dif. expression method
 # Requires: contrasts to be defined (see below)
