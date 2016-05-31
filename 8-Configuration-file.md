@@ -274,4 +274,8 @@ pe=myLib3 myLib4
 # <quant_method>_params=options
 # Example
 # htseq_params= -q
+
+# Enable the options/parameters used by Expression Atlas
+# atlas_run=y
+
 </PRE>
