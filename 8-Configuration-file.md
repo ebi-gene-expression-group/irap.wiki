@@ -268,23 +268,34 @@ pe=myLib3 myLib4
 ##################################################################
 #
 # Passing/overriding parameters
-
+#
 # It is possible to pass parameters to the mappers and quantification
-# methods but that should be done carefully since it may break the
-# pipeline (if the location of the input and/or output files is
+# methods. Note that this should be done carefully since it may break the
+# pipeline (e.g., if the location of the input and/or output files is
 # changed).
+##################################################################
 
 # Overriding/changing the mappers' parameters:
+
+# options used to align
 # <mapper>_map_options=options 
 # Example:
 # tophat2_map_options=--min-intron-length 5 --no-coverage-search
 
+# options used to index
+# <mapper>_index_options=options 
+# Example:
+# star_index_params=--limitGenomeGenerateRAM=31000000000
+
+##################################################################
 # Overriding/changing the parameters of the quantification methods: 
 # <quant_method>_params=options
 # Example
 # htseq_params= -q
 
+##################################################################
 # Enable the options/parameters used by Expression Atlas
-# atlas_run=y
+# 
+# sop=atlas
 
 </PRE>
