@@ -285,7 +285,7 @@ pe=myLib3 myLib4
 # options used to index
 # <mapper>_index_options=options 
 # Example:
-# star_index_params=--limitGenomeGenerateRAM=31000000000
+# star_index_options=--limitGenomeGenerateRAM=31000000000
 
 ##################################################################
 # Overriding/changing the parameters of the quantification methods: 
