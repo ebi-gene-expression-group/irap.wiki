@@ -61,7 +61,7 @@ Check the *Finish the configuration* topic below to conclude the installation.
  "step by step". This procedure may be useful when the full automatic
  installation procedure described above fails.
 
- Please run the following commands in the *same* [bash](https://www.gnu.org/software/bash/) shell.  
+ Please run the following commands in the *same* [bash](https://www.gnu.org/software/bash/) shell and in the top-level iRAP source directory (e.g.,irap_clone folder if the above git clone command was used to download iRAP).   
 
 1. `export IRAP_DIR=path_to_directory_where_irap_will_be_installed`
 2. `scripts/irap_install.sh -s . -x deps`
