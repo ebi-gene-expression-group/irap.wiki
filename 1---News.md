@@ -1,5 +1,5 @@
 #News about iRAP.
-* 14/12/2016 - Release 0.8.2a. Several fixes, performance improvements, and 3rd party upgrades. New: initial support for Salmon and HISAT2. 
+* 14/12/2016 - Release 0.8.2. Several fixes, performance improvements, and 3rd party upgrades. New: initial support for Salmon and HISAT2. 
 * 16/02/2016 - Release 0.8.0a. New release with upgraded version of different tools. Several fixes and performance improvements in iRAP code. Improved installation script (more flexible and with less dependencies). Docker images available for Fedora and Ubuntu. Support for new quantification methods: kallisto, RSEM, and StringTie. Added support for gene fusion  analysis (current method supported is FusionMap). Note that since it is a major new release it is not fully backwards compatible to version 0.7.x.
 * 19/03/2015 - Moving to GitHub.
 * 15/03/2015 - Release 0.6.1. Several fixes and initial support for DESeq2.
