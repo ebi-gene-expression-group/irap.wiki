@@ -50,6 +50,7 @@
  qual_filtering=on
  # Use a contamination data set to filter out reads
  cont_index=no
+ # Note: the options below this line are not required for irap_single_lib
  # Toplevel directory with the data
  # data_dir= 
  # some contrasts...
@@ -63,7 +64,7 @@
  FA=SRR933983.fastq.gz
  FA_rs=50
  FA_qual=33
- 
+
  FB=SRR933984.fastq.gz
  FB_rs=50
  FB_qual=33
