@@ -17,11 +17,13 @@
 | STAR | star |
 | TopHat 1 | tophat1 |
 | TopHat 2 | tophat2 | 
+| HISAT2 | hisat2|
 
 More information about the different mappers and links to the
-respective websites may be found [[http://wwwdev.ebi.ac.uk/fg/hts_mappers][here]]. MapSplice is not installed by
-default (run irap_install.sh with the -x mapsplice option to try to
-install it).
+respective websites may be found [[http://wwwdev.ebi.ac.uk/fg/hts_mappers][here]]. Some mappers (e.g., mapsplice) may not be installed by default. The installation script may be used to install these mappers by using the -x option. For instance, the following command would try to install MapSplice in the existing iRAP installation 
+#+BEGIN_EXAMPLE
+irap_install.sh -s change_to_path_to_irap_source_folder -x mapsplice 
+#+END_EXAMPLE
 
 ** Quantification
 
@@ -37,6 +39,7 @@ install it).
 | NURD| nurd |
 | RSEM (only works with STAR aligner) | rsem |
 | StringTie| stringtie |
+| Salmon | salmon|
 
 ** Differential expression (DE)
 
