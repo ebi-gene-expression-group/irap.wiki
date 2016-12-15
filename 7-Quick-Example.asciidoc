@@ -50,9 +50,10 @@
  qual_filtering=on
  # Use a contamination data set to filter out reads
  cont_index=no
- # Note: the options below this line are not required for irap_single_lib
  # Toplevel directory with the data
- # data_dir= 
+ data_dir=data
+ 
+ # Note: the options below this line are not required for irap_single_lib
  # some contrasts...
  # GA=Group A
  contrasts=GAvsGB GBvsGA
