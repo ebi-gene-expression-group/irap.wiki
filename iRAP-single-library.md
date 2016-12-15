@@ -1,16 +1,16 @@
 # iRAP single library
 
-**irap_single_lib** is a wrapper to iRAP that makes the process to perform a subset of analysis (e.g., alignment, quantification) a single library independently more straightforward. 
+**irap_single_lib** is a wrapper to iRAP that makes more straightforward the processing of a single library independently. Only a subset of the analysis supported by iRAP may be carried out using **irap_single_lib**, namely alignment and gene/exon/transcript quantification. 
 
 Usage can be obtained by running
 
 `irap_single_lib -h`
 
-The required parameters are the fastq file(s) to process (.fastq.gz or .fastq) and a minimal iRAP  [configuration/control](https://github.com/nunofonseca/irap/wiki/3---How-to-run-iRAP) filecontaining information about the reference genome (fasta file), gene models ([GTF file](http://www.ensembl.org/info/website/upload/gff.html)), and methods to use (check iRAPs parameters in the Wiki).
+The required parameters are the fastq file(s) to process (.fastq.gz or .fastq) and a minimal iRAP  [configuration/control](https://github.com/nunofonseca/irap/wiki/3---How-to-run-iRAP) file containing information about the reference genome (fasta file), gene models ([GTF file](http://www.ensembl.org/info/website/upload/gff.html)), and methods to use (check iRAPs parameters in the Wiki).
 
 The genome and gene models should be placed in a folder structure as described in [here](https://github.com/nunofonseca/irap/wiki/3---How-to-run-iRAP) and exemplified [here](https://github.com/nunofonseca/irap/wiki/7-Quick-Example).
 
-Once the genome and annotation are in place and a iRAP configuration/control file is created **irap_single_lib** should be executed once with the -0 option to bootstrap the analysis, namely to create the genome indexes and other files that do not need to be generated every time a library is processed.
+Once all files are in place - the genome, annotation, and a iRAP configuration/control file -  **irap_single_lib** should be executed once with the -0 option to bootstrap the analysis, namely to create the genome indexes and other files that although necessary for the analysis, do not need to be generated every time a library is processed.
 
 `irap_single_lib -c irap.conf.file -o selected_output_folder -0`
 
