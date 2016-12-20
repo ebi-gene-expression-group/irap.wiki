@@ -1,6 +1,6 @@
 # iRAP single library
 
-**irap_single_lib** is a wrapper to the main iRAP script that is designed to process a single RNAseq library. Only a subset of the analysis supported by iRAP may be carried out using **irap_single_lib**, namely alignment and gene/exon/transcript quantification. 
+**irap_single_lib** is a wrapper to the main iRAP script that is designed to process a single RNAseq library. Only a subset of the analysis supported by iRAP may be carried out using **irap_single_lib**, namely alignment and gene/exon/transcript level quantification. 
 
 Usage can be obtained by running
 
