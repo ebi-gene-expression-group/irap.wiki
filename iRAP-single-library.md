@@ -1,6 +1,6 @@
 # iRAP single library
 
-**irap_single_lib** is a wrapper to iRAP that makes more straightforward the processing of a single library independently. Only a subset of the analysis supported by iRAP may be carried out using **irap_single_lib**, namely alignment and gene/exon/transcript quantification. 
+**irap_single_lib** is a wrapper to the main iRAP script that is designed to process a single RNAseq library. Only a subset of the analysis supported by iRAP may be carried out using **irap_single_lib**, namely alignment and gene/exon/transcript quantification. 
 
 Usage can be obtained by running
 
@@ -10,7 +10,7 @@ The required parameters are the fastq file(s) to process (.fastq.gz or .fastq) a
 
 The genome and gene models should be placed in a folder structure as described in [here](https://github.com/nunofonseca/irap/wiki/3---How-to-run-iRAP) and exemplified [here](https://github.com/nunofonseca/irap/wiki/7-Quick-Example).
 
-Once all files are in place - the genome, annotation, and a iRAP configuration/control file -  **irap_single_lib** should be executed once with the -0 option to bootstrap the analysis, namely to create the genome indexes and other files that although necessary for the analysis, do not need to be generated every time a library is processed.
+Once all files are in place - the genome, annotation, and a iRAP configuration/control file -  **irap_single_lib** should be executed once with the -0 option to bootstrap the analysis - to create the genome indexes and other files that only need to be generated once, independently of the number of libraries processed with a given control file.
 
 `irap_single_lib -c irap.conf.file -o selected_output_folder -0`
 
@@ -25,9 +25,10 @@ The resulting output files are placed in the directory *selected_output_folder*.
 Start by downloading the data and creating the configuration file has described in [this example](https://github.com/nunofonseca/irap/wiki/7-Quick-Example). 
 
 To simplify, assuming that the control file is in $IRAP_DIR folder, we first bootstrap by running **irap_single_lib** with the -0 option as follows:
+
 `cd $IRAP_DIR
-irap_single_lib -c ecoli_example.conf -0 -o output_folder
-`
+irap_single_lib -c ecoli_example.conf -0 -o output_folder`
+
 To process one of the libraries downloaded in the examples, e.g., SRR933983.fastq.gz, the following command would be used:
 
 `irap_single_lib -1 data/reference/ecoli_k12/SRR933991.fastq.gz -c ecoli_example.conf -o output_folder`
