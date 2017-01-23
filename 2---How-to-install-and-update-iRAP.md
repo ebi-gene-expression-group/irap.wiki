@@ -87,6 +87,9 @@ In order to run iRAP several environment variables need to be defined in the she
 # Update
 
 1. Go to the iRAP directory obtained from the repository (see point 1 above in Install). Ensure that iRAP's environment is setup (e.g., assuming that iRAP was installed in the irap_install folder do `source irap_install/irap_setup.sh`)
-2. Get the updates: `git pull`
-3. Update iRAP's installed code (use only when the minor version changed): `./scripts/irap_install.sh -u -s .`
-4. Update iRAP's installed code and all dependencies: `./scripts/irap_install.sh -a -s .`
+2. Get the updates: 
+   `git pull`
+3. Update iRAP's installed code (use only when the minor version changed): 
+   `./scripts/irap_install.sh -u -s .`
+4. Update iRAP's installed code and all dependencies: 
+  `./scripts/irap_install.sh -a -s .`
