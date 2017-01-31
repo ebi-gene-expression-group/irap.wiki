@@ -1,6 +1,7 @@
 
 # How to run iRAP in a nutshell
 
+Once iRAP is installed and [configured](https://github.com/nunofonseca/irap/wiki/2---How-to-install-and-update-iRAP#finish-the-configuration):
 1. Prepare your  configuration/control file (an example is available in docs/myexp.conf)
 2. Add the required data to the data directory (see [example](http://github.com/nunofonseca/irap/wiki/7-Quick-Example) for a brief explanation):
  * reference genome (file in FASTA format)
