@@ -30,6 +30,12 @@ gtf_file=Homo_sapiens.GRCh37.66.gtf
 # Quantification method
 #quant_method=<pick one supported by IRAP>
 
+
+# Dominant transcript fold-change
+# Only applicable if a transcript quantification method is used
+# 'n' disables the generation of the dominant transcript file
+dt_fc=2
+
 # normalization of counts
 # tool to use (irap|none)
 # default: none
