@@ -91,5 +91,5 @@ In order to run iRAP several environment variables need to be defined in the she
    `git pull`
 3. Update iRAP's installed code (use only when the minor version changed): 
    `./scripts/irap_install.sh -u -s .`
-4. Update iRAP's installed code and all dependencies: 
+4. Alternatively to step 3, to update iRAP's code and all 3rd party dependencies: 
   `./scripts/irap_install.sh -a -s .`
