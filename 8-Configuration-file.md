@@ -104,6 +104,11 @@ dt_fc=2
 # only applicable if qual_filtering is on
 #trim_reads=y
 
+# Minimum read size/length after trimming
+# If trimming is enabled, reads will be trimmed to have the number of bases defined by this parameter.
+# By default, if trimming is enabled, reads will be trimmed to have 85% of the original length. 
+# min_read_length=50
+
 # Minimum base quality accepted (def. 10)
 #min_read_quality=10
 
