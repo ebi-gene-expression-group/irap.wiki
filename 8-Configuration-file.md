@@ -51,6 +51,10 @@ dt_fc=2
 
 #de_method=<pick one supported by IRAP>
 
+# Filter the genes for DE analysis
+# - keep the genes with a total number of reads above de_min_count
+# de_min_count=0
+
 # used only in the HTML reports
 # de_pvalue_cutoff=0.05
 # de_num_genes_per_table=300
