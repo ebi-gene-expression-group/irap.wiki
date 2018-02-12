@@ -3,13 +3,13 @@
 
 iRAP can perform gene set enrichment (GSE) analysis based on the
 differential expression results.  Currently only the
-[http://www.bioconductor.org/packages/release/bioc/html/piano.html
-Piano] tool is supported but the following methods available in Piano
+[http://www.bioconductor.org/packages/release/bioc/html/piano.html]
+Piano tool is supported but the following methods available in Piano
 may be used: mean, median, sum, fisher, stouffer, tailStrength,
 wilcoxon, reporter, and page. For information about these methods and
 Piano we refer to the Piano documentation available
-[http://www.bioconductor.org/packages/release/bioc/html/piano.html
-here].
+[http://www.bioconductor.org/packages/release/bioc/html/piano.html]
+here.
 
 To enable GSE analysis in iRAP is necessary to explicitly enable it
 in the configuration file by defining the tool that is going to
