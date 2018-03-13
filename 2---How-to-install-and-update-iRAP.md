@@ -90,10 +90,15 @@ Several environment (shell) variables need to be defined in order to run iRAP . 
 
 # Update iRAP
 
-1. Go to the iRAP directory obtained using git clone or by downloading the lastest tarball (see point 1 above in Install). Ensure that iRAP's environment is set up (e.g., assuming that iRAP was installed in the irap_install folder do `source irap_install/irap_setup.sh`).
+1. Go to the iRAP directory obtained using git clone or by downloading the lastest tarball (see point 1 above in Install). Ensure that iRAP's environment is set up - assuming that iRAP was installed in the irap_install folder do 
+  `source irap_install/irap_setup.sh`
+
 2. If the folder was cloned (obtained using git clone) then update the contents otherwise skip to next step
+
    `git pull`
 3. Update iRAP's installed code (recommended when only the patch number was incremented): 
+
    `./scripts/irap_install.sh -u -s .`
 4. Alternatively to step 3, to update iRAP's code and all 3rd party dependencies: 
-  `./scripts/irap_install.sh -a -s .`
+
+   `./scripts/irap_install.sh -a -s .`
