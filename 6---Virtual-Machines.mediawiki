@@ -7,8 +7,3 @@
 
 Information about iRAP's docker wrapper for [http://pancancer.info/ PanCancer] project is available [https://github.com/nunofonseca/irap/tree/master/pcawg/README.txt here]. 
 
-=VirtualBox=
-
-For a quick test you can download [http://www.ebi.ac.uk/~nf/irap/vm/irap_vm.zip this] Fedora 20 (64 bits) Virtual Machine with a copy of iRAP (0.6.1) already installed and configured.
-
-To run the virtual machine (you will need [http://www.virtualbox.org/wiki/VirtualBox VirtualBox]). The login is irap and no password is required.

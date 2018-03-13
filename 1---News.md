@@ -1,4 +1,11 @@
 #News about iRAP.
+* 13/03/2018 - Release 1.0.0a. New major (alpha) release. New: support for single-cell RNA-seq (smart-seq2, drop-seq, 10X, ...).  Several fixes and performance improvements in iRAP's code, update of 3rd party tools (e.g., mappers, quantification tools). iRAP  now follows semantic versioning (https://semver.org/).
+* 09/01/2018 - Release 0.8.5p8 DESeq and DESeq2: support quantification matrices with floats.
+* 27/11/2017 - Release 0.8.5p7 Fix issue #36. Changed install script: OSA aligner is no longer installed by default (it may still be installed with the -x option available in irap_install.sh ) .
+* 08/09/2017 - Release 0.8.5p3 Fixed bug in irap_single_lib where a few files were not being copied to the final folder. Other minor changes.
+* 11/05/2017 - Release 0.8.5p2 Fix: issue #28
+* 27/04/2017 - Release 0.8.5p1 Bug fix: fixed a failure that occured in debian based distros due to the use of the rename command.
+* 23/03/2017 - Release 0.8.5. Bug fixes. Improved support for transcript quantification: generation of relative isoform usage and dominant transcripts. Star support: more flexible parameter customization.
 * 20/01/2017 - Release 0.8.3. Improved support for large genomes (big_genome=y option); bowtie2 upgrade; minor fixes. 
 * 14/12/2016 - Release 0.8.2. Several fixes, performance improvements, and 3rd party upgrades. New: initial support for Salmon and HISAT2. 
 * 16/02/2016 - Release 0.8.0a. New release with upgraded version of different tools. Several fixes and performance improvements in iRAP code. Improved installation script (more flexible and with less dependencies). Docker images available for Fedora and Ubuntu. Support for new quantification methods: kallisto, RSEM, and StringTie. Added support for gene fusion  analysis (current method supported is FusionMap). Note that since it is a major new release it is not fully backwards compatible to version 0.7.x.

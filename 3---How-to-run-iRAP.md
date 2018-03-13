@@ -12,19 +12,31 @@ Once iRAP is installed and [configured](https://github.com/nunofonseca/irap/wiki
 3. Dry run to check if all required input files are in place
 
        `irap conf=myexp.conf -n`
-4. Run the analysis (this may take  a long time)
+
+alternatively, if processing single-cell data then irap_sc program should be used
+
+       `irap_sc conf=myexp.conf -n`
+
+4. Run the analysis (this may take a long time)
     * Minimal command line options, e.g.,
 
        `irap conf=myexp.conf`
+alternatively, if processing single-cell data       
+       `irap_sc conf=myexp.conf`
+       
     * Define or override options given in the configuration file, e.g.,
 
        `irap conf=myexp.conf mapper=tophat1 quant_method=htseq1 de_method=deseq`
-    * Use the irap_lsf command to speed up the analysis by exploiting multiple    computers in a cluster with the LSF job scheduler. irap_lsf accepts the same parameters as irap but splits the analysis into multiple jobs, e.g,
+       `irap_sc conf=myexp.conf mapper=tophat1 quant_method=htseq1 de_method=deseq`       
+    * Use the irap_lsf command to speed up the analysis by exploiting multiple computers in a cluster with the LSF job scheduler. irap_lsf accepts the same parameters as irap but splits the analysis into multiple jobs, e.g,
 
        `irap_lsf conf=myexp.conf` 
 
        `irap_lsf conf=myexp.conf mapper=tophat1 quant_method=htseq1 de_method=deseq`
- 
+
+     When processing single-cell data provide the -s option
+            `irap_lsf -s conf=myexp.conf`
+	    
      More details [here](http://github.com/nunofonseca/irap/wiki/LSF).
 
 5. Check the  results

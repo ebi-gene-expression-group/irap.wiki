@@ -19,8 +19,11 @@ options to the install (run irap_install.sh with -h to get the full
 list of options) or go to the install option 2 below. 
 
 
+1.a Get the latest version of iRAP from https://github.com/nunofonseca/irap/releases/latest (replace 1.0.0a by the latest version)
 
-1. Get iRAP from the repository 
+`wget https://github.com/nunofonseca/irap/archive/v1.0.0a.tar.gz -o irap.tar.gz && tar xzvf irap.tar.gz && mv irap-1.0.0a irap_clone`
+
+1.b Get iRAP using git clone
 
 `git clone https://github.com/nunofonseca/irap.git  irap_clone`
 
@@ -70,26 +73,27 @@ Check the *Finish the configuration* topic below to conclude the installation.
 5. `scripts/irap_install.sh -s . -x R_packages`
 6. `scripts/irap_install.sh -s . -x mappers`
 7. `scripts/irap_install.sh -s . -x quant`
-8. `scripts/irap_install.sh -s . -x fastq_qc`
-9. `scripts/irap_install.sh -s . -x perl_packages`
-10. `scripts/irap_install.sh -s . -x data`
-11. `scripts/irap_install.sh -s . -v`
+8. `scripts/irap_install.sh -s . -x fastx`
+9. `scripts/irap_install.sh -s . -x fastq_qc`
+10. `scripts/irap_install.sh -s . -x perl_packages`
+11. `scripts/irap_install.sh -s . -x data`
+12. `scripts/irap_install.sh -s . -v`
 
 # Finish the configuration
 
-In order to run iRAP several environment variables need to be defined in the shell. To setup the shell (Bash) environment using the irap_setup.sh file: e.g., assuming that you installed IRAP in irap_install you could setup the environment using
+Several environment (shell) variables need to be defined in order to run iRAP . To setup the shell (Bash) environment using the irap_setup.sh file: e.g., assuming that you installed IRAP in irap_install you could setup the environment using
 
 `source irap_install/irap_setup.sh` 
 
    or, assuming that you use Bash as your shell, add the contents of the irap_setup.sh file to your ~/.bash_profile file
 
 
-# Update
+# Update iRAP
 
-1. Go to the iRAP directory obtained from the repository (see point 1 above in Install). Ensure that iRAP's environment is setup (e.g., assuming that iRAP was installed in the irap_install folder do `source irap_install/irap_setup.sh`)
-2. Get the updates: 
+1. Go to the iRAP directory obtained using git clone or by downloading the lastest tarball (see point 1 above in Install). Ensure that iRAP's environment is set up (e.g., assuming that iRAP was installed in the irap_install folder do `source irap_install/irap_setup.sh`).
+2. If the folder was cloned (obtained using git clone) then update the contents otherwise skip to next step
    `git pull`
-3. Update iRAP's installed code (use only when the minor version changed): 
+3. Update iRAP's installed code (recommended when only the patch number was incremented): 
    `./scripts/irap_install.sh -u -s .`
 4. Alternatively to step 3, to update iRAP's code and all 3rd party dependencies: 
   `./scripts/irap_install.sh -a -s .`

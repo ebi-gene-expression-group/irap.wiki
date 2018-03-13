@@ -40,6 +40,16 @@ irap_install.sh -s change_to_path_to_irap_source_folder -x mapsplice
 | RSEM (only works with STAR aligner) | rsem |
 | StringTie| stringtie |
 | Salmon | salmon|
+| DEXSeq | dexseq |
+| BitSeq        | bitseq        |
+| FeatureCounts | featurecounts |
+| umis          | umis          |
+| umi_count     | umi_count     |
+
+Exon level quantification can be enabled by defining the parameter exon_quant_method (e.g., exon_quant_method=dexseq). Currently the only exon quantification methods supported are StringTie, DEXSeq, FeatureCounts.
+
+Unique molecular identifiers (UMI) counting methods supported: umis and umi_count.
+
 
 ** Differential expression (DE)
 
@@ -50,7 +60,13 @@ irap_install.sh -s change_to_path_to_irap_source_folder -x mapsplice
 | DESeq2 | deseq2 |
 | EdgeR | edger |
 | VOOM  | voom  |
+| EBSeq | ebseq |
 
+Transcript level differential expression method may be selected by
+defining the parameter transcript_de_method.
+
+Exon level differential expression method may be selected by defining
+the parameter exon_de_method (currently on dexseq is supported).
 
 ** Gene set enrichment analysis (GSE)
 
