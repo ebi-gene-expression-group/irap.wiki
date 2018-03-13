@@ -99,9 +99,11 @@
 > `ls ecoli_ex/irap_qc/*.f.fastq.gz`
 
 ** Bam files
+
 > `ls ecoli_ex/irap_qc/hisat2/*.bam`
 
 ** Gene level quantification
+
 > `ls ecoli_ex/irap_qc/hisat2/htseq2/genes.raw.htseq2.tsv`
 
 ** Transcript/isoform level quantification
@@ -113,8 +115,8 @@
 > `ls ecoli_ex/irap_qc/hisat2/htseq2/exons.raw.htseq2.tsv`
 
 ** Differential expression
-> `ls ecoli_ex/irap_qc/hisat2/htseq2/deseq/*.genes_de.tsv`
 
+> `ls ecoli_ex/irap_qc/hisat2/htseq2/deseq/*.genes_de.tsv`
 
 * Run iRAP to process the experiment with a different set of methods 
  
