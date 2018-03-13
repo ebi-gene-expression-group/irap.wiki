@@ -38,7 +38,7 @@ alternatively, if processing single-cell data
 > `irap_lsf conf=myexp.conf mapper=tophat1 quant_method=htseq1 de_method=deseq`
 
      When processing single-cell data provide the -s option
-`irap_lsf -s conf=myexp.conf`
+> `irap_lsf -s conf=myexp.conf`
 	    
      More details [here](http://github.com/nunofonseca/irap/wiki/LSF).
 
@@ -52,13 +52,13 @@ alternatively, if processing single-cell data
 
     * Use the irap_report_lsf command to speed up the report generation by exploiting multiple  computers in a cluster with the LSF job scheduler. 
 
-`irap_report_lsf conf=myexp.conf`
+> `irap_report_lsf conf=myexp.conf`
 
     * To regenerate the HTML report after adding/removing samples or contrasts from the configuration file
 
-`irap [same options used to run the analysis] clean_report`
+> `irap [same options used to run the analysis] clean_report`
 
-`irap [same options used to run the analysis] report`
+> `irap [same options used to run the analysis] report`
       
 ----
 
