@@ -16,8 +16,11 @@
 * Put the genome and annotation files in the respective species folder
 
  cd $IRAP_DIR/data/reference/ecoli_k12
- wget -c ftp://ftp.ensemblgenomes.org/pub/release-19/bacteria//fasta/bacteria_22_collection/escherichia_coli_str_k_12_substr_mg1655 /dna/Escherichia_coli_str_k_12_substr_mg1655.GCA_000005845.1.19.dna.toplevel.fa.gz 
- wget -c ftp://ftp.ensemblgenomes.org/pub/release-19/bacteria//gtf/bacteria_22_collection/escherichia_coli_str_k_12_substr_mg1655/Escherichia_coli_str_k_12_substr_mg1655.GCA_000005845.1.19.gtf.gz
+ wget -c ftp://ftp.ensemblgenomes.org/pub/release-37/bacteria/fasta/bacteria_122_collection/escherichia_coli_k_12_gca_000981485/dna/Escherichia_coli_k_12_gca_000981485.EcoliK12AG100.dna.chromosome.I.fa.gz
+ wget -c ftp://ftp.ensemblgenomes.org/pub/release-37/bacteria/gtf/bacteria_122_collection/escherichia_coli_k_12_gca_000981485/Escherichia_coli_k_12_gca_000981485.EcoliK12AG100.90.gtf.gz
+ gunzip -f Escherichia_coli_k_12_gca_000981485.EcoliK12AG100.90.gtf.gz
+ # remove the header from the GTF
+ cat Escherichia_coli_k_12_gca_000981485.EcoliK12AG100.90.gtf | grep -v "^#" > tmp && mv tmp Escherichia_coli_k_12_gca_000981485.EcoliK12AG100.90.gtf
 
 * Put the FASTQ files in the respective species raw_data folder
 
@@ -36,31 +39,31 @@
 
 * Create iRAP's experiment configuration/control file 
 
-
- # minimal configuration file
  # experiment name
  name=ecoli_ex
  # species
  species=ecoli_k12
  # reference genome
- reference=Escherichia_coli_str_k_12_substr_mg1655.GCA_000005845.1.19.dna.toplevel.fa.gz
+ reference=Escherichia_coli_k_12_gca_000981485.EcoliK12AG100.dna.chromosome.I.fa.gz
  # gtf file
- gtf_file=Escherichia_coli_str_k_12_substr_mg1655.GCA_000005845.1.19.gtf.gz
+ gtf_file=Escherichia_coli_k_12_gca_000981485.EcoliK12AG100.90.gtf
+ # 
+ user_trans=auto
  # Enable filtering based on quality
  qual_filtering=on
  # Use a contamination data set to filter out reads
  cont_index=no
  # Toplevel directory with the data
- data_dir=data
- # Note: the options below this line are not required for irap_single_lib
+ data_dir=$(IRAP_DIR)/data
+ mapper=bowtie2
  # some contrasts...
  # GA=Group A
  contrasts=GAvsGB GBvsGA
  GAvsGB=GA GB
  GBvsGA=GB GA
  GA=FA FB FC
- GB=FD FE FF
- se=FA FB FC FD FE FF
+ GB=FD FE 
+ se=FA FB FC FD FE 
  FA=SRR933983.fastq.gz
  FA_rs=50
  FA_qual=33
@@ -69,14 +72,14 @@
  FB_qual=33
  FC=SRR933985.fastq.gz
  FC_rs=50
- FC_qual=33 
+ FC_qual=33
  FD=SRR933989.fastq.gz
  FD_rs=50
  FD_qual=33
  FE=SRR933990.fastq.gz
  FE_rs=50
  FE_qual=33
- FF=SRR933991.fastq.gz
+ FF=SRR933990.fastq.gz
  FF_rs=50
  FF_qual=33
 
