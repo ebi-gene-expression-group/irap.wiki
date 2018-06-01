@@ -2,7 +2,7 @@
 == Intoduction  ==
 
 * Experiment: E-GEOD-48829
-* Species: Escherichia coli str. K-12 substr. MG1655
+* Species: Escherichia coli
 * Assumptions: iRAP was installed and configured.
 * All analysis should take less than two hours to run.
 
